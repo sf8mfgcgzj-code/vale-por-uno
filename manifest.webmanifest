@@ -1,0 +1,9 @@
+{
+  "name": "Vale por un... ❤️",
+  "short_name": "Mis vales ❤️",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff8f8",
+  "theme_color": "#8f294c",
+  "icons": [{"src":"/heart.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
